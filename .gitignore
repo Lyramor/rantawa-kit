@@ -1,0 +1,8 @@
+.env
+.DS_Store
+__pycache__/
+# hasil render dan berkas yang bisa dibikin ulang
+film/**/out/
+film/**/voice/*.f32
+output/*
+!output/.gitkeep

@@ -1,0 +1,65 @@
+{
+  "lead": {
+    "voice_id": "D8bDcZZUyxr49pojMhfJ",
+    "candidates": [
+      "TarMqWvU7A5aPTqoxs3p",
+      "D8bDcZZUyxr49pojMhfJ",
+      "CuXlHfIAaCXYki6Spa1y"
+    ],
+    "picked": 2
+  },
+  "mother": {
+    "voice_id": "SEA0LHubAzu4wnL8zXqA",
+    "candidates": [
+      "SEA0LHubAzu4wnL8zXqA",
+      "070GMgD5WLIHwsEZfxqA",
+      "lPbUrb5TBPPEhpeXju4G"
+    ],
+    "picked": 1
+  },
+  "landlady": {
+    "voice_id": "2Mk7wyv6V8kRTQCnbNPz",
+    "candidates": [
+      "2Mk7wyv6V8kRTQCnbNPz",
+      "PP9l0ULu3SjPUBngoNv8",
+      "D5UrhYnWlMDI1BR1UrYH"
+    ],
+    "picked": 1
+  },
+  "ucup": {
+    "voice_id": "9DSTBCXVKqTkNyHn4WxQ",
+    "candidates": [
+      "9DSTBCXVKqTkNyHn4WxQ",
+      "zxCQUA43SpJsdf9gJqVX",
+      "yRO0iTtwNvBUB7jXXM0A"
+    ],
+    "picked": 1
+  },
+  "boss": {
+    "voice_id": "WPqKCBkFO7Qq3giTPunU",
+    "candidates": [
+      "WPqKCBkFO7Qq3giTPunU",
+      "lDRQudzN5nmAfsEmaB1J",
+      "J8E5F61CKd7U197YTIPn"
+    ],
+    "picked": 1
+  },
+  "supervisor": {
+    "voice_id": "lDRQudzN5nmAfsEmaB1J",
+    "candidates": [
+      "WPqKCBkFO7Qq3giTPunU",
+      "lDRQudzN5nmAfsEmaB1J",
+      "J8E5F61CKd7U197YTIPn"
+    ],
+    "picked": 2
+  },
+  "guard": {
+    "voice_id": "XfnxKkQwrypbX80QNuMq",
+    "candidates": [
+      "XfnxKkQwrypbX80QNuMq",
+      "PQJmlR8qqf3qBbDfvi74",
+      "S7psg9mk9pfJkPxT7R9F"
+    ],
+    "picked": 1
+  }
+}

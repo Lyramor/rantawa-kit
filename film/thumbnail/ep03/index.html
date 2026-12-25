@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rantawa: thumbnail</title>
+<style>
+  :root { --cream: #FBF3E2; --ink: #3A302C; --accent: #E0A63A; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--ink); }
+  canvas { display: block; }
+  .overlay { position: absolute; inset: 0; font-family: 'Avenir Next Condensed', 'DIN Condensed', 'Arial Narrow', sans-serif; font-weight: 800; text-transform: uppercase; color: var(--cream); pointer-events: none; }
+  #label, #sub, #title { display: none; }
+  /* Slogannya di atas judul: bagian bawah tengah ketutup foto profil di aplikasi HP. */
+  #logo { position: absolute; left: var(--x); top: var(--y); visibility: hidden; }
+  #logo b { display: block; font-size: var(--size); line-height: 0.86; letter-spacing: 0.02em; -webkit-text-stroke: 0.13em var(--ink); paint-order: stroke fill; filter: drop-shadow(0 0.055em 0 var(--ink)); }
+  #logo span { display: block; width: max-content; font-size: calc(var(--size) * 0.225); line-height: 1; font-weight: 700; letter-spacing: 0.03em; margin: 0 0 0.62em 0; color: var(--ink); background: var(--accent); padding: 0.28em 0.55em 0.22em; }
+  #logo { left: 0; right: 0; top: 14.2vh; text-align: center; visibility: visible; }
+  #logo b { font-size: 188px; } #logo b.hot { color: #FFC93C; font-size: 178px; margin-top: 0.05em; white-space: nowrap; }
+  #logo span { font-size: 48px; margin: 0 auto 0.5em; }
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="overlay">
+  <div id="label"><div class="clip"><div id="name"></div></div><div class="clip"><div id="role"></div></div></div>
+  <div id="sub"></div>
+  <div id="logo"><span>Rantawa, episode 3</span><b>Sendirian</b><b class="hot">di kantor</b></div>
+  <div id="title"><b>Rantawa</b><span>Jauh dari rumah, tetep ketawa</span></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+#!/bin/zsh
+# Satu pintu buat semua langkah. Jalankan ./kit tanpa argumen buat lihat daftarnya.
+set -e
+ROOT=${0:A:h}; cd $ROOT
+[[ -f .env ]] && { set -a; . ./.env; set +a }
+export LEMO=${LEMO:-$HOME/lemo-opuscar} PYTHONDONTWRITEBYTECODE=1
+PY=$LEMO/.venv/bin/python; cmd=${1:-help}; [[ $# -gt 0 ]] && shift
+sheet() { $PY $(find $LEMO/core -name sheet.py | head -1) "$@" }
+need() { [[ $# -ge $1+1 ]] || { echo "argumennya kurang, lihat ./kit"; exit 1 } }
+case $cmd in
+  doctor)
+    ok() { print "  ok    $1" }; no() { print "  BELUM $1"; bad=1 }; bad=0
+    command -v node >/dev/null && ok "node $(node -v)" || no "node (brew install node)"
+    command -v ffmpeg >/dev/null && ok ffmpeg || no "ffmpeg (brew install ffmpeg)"
+    [[ -d $LEMO/core ]] && ok "lemo-opuscar di $LEMO" || no "lemo-opuscar, lihat docs/01-kebutuhan.md"
+    $PY -c 'import numpy, scipy, PIL' 2>/dev/null && ok "python (numpy, scipy, pillow)" || no "python di $LEMO/.venv"
+    [[ -n $ELEVENLABS_API_KEY ]] && ok "kunci ElevenLabs" || no "ELEVENLABS_API_KEY di .env (cuma perlu buat rekam suara)"
+    [[ -x ${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender} ]] && ok Blender || no "Blender (cuma perlu buat bikin aset baru)"
+    exit $bad ;;
+  new)
+    need 1 "$@"; dst=film/$1; [[ $1 == ep[0-9][0-9]-* ]] || { echo "namanya ep<NN>-<slug>, misalnya ep06-tamu"; exit 1 }
+    [[ -e $dst ]] && { echo "$dst sudah ada"; exit 1 }
+    mkdir -p $dst; cp -R film/_template/. $dst/; rm -rf $dst/voice $dst/out
+    sed -i '' "s#film/_template#$dst#g" $dst/*.py
+    echo "$dst siap. Tulis dialog di lines.py, lalu ./kit voice $dst" ;;
+  cast|pick) $PY resource/voice/cast.py $cmd "$@" ;;
+  voice)   need 1 "$@"; $PY tools/voice.py "$@"; $PY tools/prep.py $1 ;;
+  prep)    need 1 "$@"; $PY tools/prep.py $1 ;;
+  sound)   need 1 "$@"; $PY $1/sound.py ;;
+  stills)  # stills <episode> <adegan|all> [pecahan...]
+    need 1 "$@"; ep=$1; only=${2:-all}; shift; [[ $# -gt 0 ]] && shift; [[ $# -gt 0 ]] || set -- 0.15 0.6 0.95; out=$ep/out/stills; rm -rf $out; mkdir -p $out
+    node tools/marks.mjs $ep $out $only "$@"; sheet $ep/out/stills.jpg $out/*.jpg --cols 9 --w 220 ;;
+  seq)     # seq <episode> <adegan> <mulai> <selesai> [jumlah]
+    need 4 "$@"; out=$1/out/seq; rm -rf $out; mkdir -p $out
+    node tools/seq.mjs $1 $out/f $2 $3 $4 ${5:-16}; sheet $1/out/seq.jpg $out/*.jpg --cols 8 --w 230 ;;
+  overlap) need 1 "$@"; node tools/check_overlap.mjs $1 ${2:-0.55} ;;
+  build)   # build <episode> [keluaran.mp4]
+    need 1 "$@"; n=0; [[ ${1:t} == ep[0-9][0-9]-* ]] && n=$(( 10#${${1:t}[3,4]} ))
+    dst=${2:-output/rantawa_$n/rantawa_$n.mp4}; zsh tools/build.sh $1 $dst ${dst:r}_sheet.jpg; $ROOT/kit check $dst ;;
+  thumb)   need 2 "$@"; mkdir -p ${2:h}; node tools/shoot.mjs $1 $2; echo $2 ;;
+  check)   # hitam, macet, dan keras suaranya. Nggak ada baris black/freeze berarti aman.
+    need 1 "$@"; ffprobe -v error -show_entries format=duration -of default=nw=1 $1
+    ffmpeg -hide_banner -i $1 -vf "blackdetect=d=0.2,freezedetect=n=-60dB:d=0.8" -af ebur128=peak=true -f null - 2>&1 | grep -E "black_start|freeze_start|^ +(I|Peak):" | tail -12 ;;
+  *) cat <<'H'
+./kit doctor                              cek yang belum terpasang
+./kit cast [peran]                        bikin 3 kandidat suara
+./kit pick <peran> <1-3>                  pasang suara pilihan
+./kit new ep06-nama                       episode baru dari templat
+./kit voice <episode> [id...]             rekam dialog, atau take tambahan buat id itu
+./kit prep <episode>                      hitung ulang durasi, bibir, subtitle
+./kit sound <episode>                     bikin musik dan efek
+./kit stills <episode> [adegan] [0.15 ..] gambar cek -> out/stills.jpg
+./kit seq <episode> <adegan> <a> <b> [n]  deretan frame buat cek gerak -> out/seq.jpg
+./kit overlap <episode>                   cari orang yang saling tembus
+./kit build <episode> [keluaran.mp4]      render penuh + suara + cek
+./kit thumb <folder> <keluaran.png>       foto thumbnail
+./kit check <video.mp4>                   cek layar hitam, macet, volume
+H
+  ;;
+esac

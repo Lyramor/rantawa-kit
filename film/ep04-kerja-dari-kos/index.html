@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Rantawa: Kerja dari Kos</title>
+<style>
+  :root { --cream: #FBF3E2; --ink: #3A302C; --accent: #E0A63A; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--ink); }
+  canvas { display: block; }
+  .overlay { position: absolute; inset: 0; font-family: 'Avenir Next Condensed', 'DIN Condensed', 'Arial Narrow', sans-serif; font-weight: 800; text-transform: uppercase; color: var(--cream); pointer-events: none; }
+  /* Tombol aplikasi menutupi seperlima bawah dan sisi kanan, jadi label naik. */
+  #label { position: absolute; left: 7.5vw; bottom: 21vh; max-width: 74vw; }
+  #label.top { bottom: auto; top: 13vh; }
+  #label .clip { overflow: hidden; }
+  #name { font-size: 9.6vw; line-height: 1; letter-spacing: 0.01em; background: var(--ink); padding: 0.09em 0.24em 0.05em; width: max-content; }
+  #role { font-size: 4.2vw; line-height: 1; font-weight: 700; letter-spacing: 0.03em; color: var(--ink); background: var(--accent); padding: 0.26em 0.55em 0.2em; width: max-content; }
+  #title { position: absolute; left: 0; right: 0; top: 12vh; text-align: center; text-shadow: 0 0.03em 0 var(--ink); }
+  #title b { display: block; font-size: 21vw; line-height: 0.95; font-weight: 800; letter-spacing: 0.005em; }
+  #title span { display: inline-block; font-size: 5vw; line-height: 1; font-weight: 700; letter-spacing: 0.03em; margin-top: 0.35em; color: var(--ink); background: var(--accent); padding: 0.26em 0.55em 0.2em; text-shadow: none; }
+  #sub { position: absolute; left: 9vw; right: 9vw; bottom: 25vh; text-align: center; font-size: 7.4vw; line-height: 1.06; letter-spacing: 0.012em; text-wrap: balance; color: var(--cream); -webkit-text-stroke: 0.2em var(--ink); paint-order: stroke fill; }
+  #sub[data-role=landlady] { color: #F6C55C; } #sub[data-role=mother] { color: #BFE3C6; }
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div class="overlay">
+  <div id="label"><div class="clip"><div id="name"></div></div><div class="clip"><div id="role"></div></div></div>
+  <div id="sub"></div>
+  <div id="title"><b>Rantawa</b><span>Jauh dari rumah, tetep ketawa</span></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+ "kamar_jaya": {
+  "rack": {"eye": [-0.1, 1.15, 0.55], "target": [1.35, 0.85, 0.95], "lens": 26, "hide": []},
+  "corner": {"eye": [0.75, 1.1, 0.35], "target": [0.1, 0.55, -1.4], "lens": 24, "hide": []},
+  "wardrobe": {"eye": [0.9, 1.25, 0.2], "target": [-1.2, 0.95, 0.95], "lens": 24, "hide": []},
+  "doorclothes": {"eye": [0.7, 1.45, -0.0], "target": [0.9, 1.4, -1.6], "lens": 30, "hide": []},
+  "desk_front": {"eye": [0.62, 1.25, 2.55], "target": [0.22, 0.93, 0.3], "lens": 34, "hide": ["wall_s"]},
+  "desk_ots": {"eye": [-0.42, 1.55, -0.75], "target": [0.42, 0.92, 1.35], "lens": 26, "hide": ["wall_n"]},
+  "from_door": {"eye": [0.95, 1.6, -2.55], "target": [-0.35, 0.75, 0.6], "lens": 24, "hide": ["wall_n", "door", "door_clothes"]},
+  "bed": {"eye": [0.95, 1.35, 0.75], "target": [-1.0, 0.62, -0.85], "lens": 26, "hide": []},
+  "top": {"eye": [2.1, 9.4, 6.4], "target": [0.42, 0.2, 0.05], "lens": 40, "hide": ["ceiling", "lamp", "bath_ceiling", "wall_s", "wall_e", "door_bath", "bath_wall_s"]},
+  "door_wall": {"eye": [0.1, 1.35, 2.7], "target": [0.35, 1.0, -1.3], "lens": 27, "hide": ["wall_s", "curtain"]},
+  "bath": {"eye": [3.9, 1.75, 0.9], "target": [2.15, 0.75, -0.95], "lens": 28, "hide": ["bath_wall_e", "bath_wall_s", "bath_ceiling"]},
+  "bath_mirror": {"eye": [2.0, 1.45, -2.6], "target": [2.2, 0.75, -0.2], "lens": 28, "hide": ["bath_wall_n"]}
+ },
+ "warung_interior": {
+  "sachets": {"eye": [1.2, 1.55, 3.0], "target": [1.85, 1.62, 1.1], "lens": 30, "hide": []},
+  "street": {"eye": [0.1, 1.45, 5.6], "target": [0.0, 1.18, 0], "lens": 27, "hide": []},
+  "order": {"eye": [-0.75, 1.6, 3.1], "target": [0.55, 1.05, 0.55], "lens": 30, "hide": []},
+  "eat": {"eye": [-3.35, 1.25, 1.35], "target": [-1.2, 0.85, 0.35], "lens": 27, "hide": ["wall_w"]},
+  "endang": {"eye": [2.2, 1.55, 0.75], "target": [0.62, 0.92, -1.4], "lens": 25, "hide": ["lamp_a"]},
+  "from_kitchen": {"eye": [1.25, 1.55, -1.1], "target": [0.2, 0.92, 1.5], "lens": 24, "hide": []},
+  "top": {"eye": [1.6, 9.4, 8.2], "target": [0.0, 0.2, 0.1], "lens": 36, "hide": ["ceiling", "front_header", "ceiling_fan", "ceiling_fan_blades", "lamp_a", "lamp_b"]},
+  "case": {"eye": [0.95, 1.35, 2.35], "target": [1.05, 0.8, 1.0], "lens": 28, "hide": []},
+  "table": {"eye": [-1.0, 1.15, 1.45], "target": [-1.72, 0.62, -0.3], "lens": 26, "hide": []}
+ },
+ "kantor": {
+  "jaya": {"eye": [-2.775, 1.34, -1.75], "target": [-3.545, 0.93, -3.45], "lens": 30, "hide": ["chair_01", "desk_01"]},
+  "ots": {"eye": [-4.145, 1.52, -4.75], "target": [-3.175, 0.82, -1.9], "lens": 25, "hide": []},
+  "desk": {"eye": [-3.825, 1.22, -4.05], "target": [-3.525, 0.66, -2.75], "lens": 27, "hide": ["chair_jaya", "jacket_jaya"]},
+  "entrance": {"eye": [-1.5, 1.5, 4.4], "target": [-6.4, 1.25, 2.7], "lens": 24, "hide": []},
+  "wide": {"eye": [3.3, 2.2, 4.6], "target": [-1.6, 0.85, -2.6], "lens": 22, "hide": []},
+  "meeting": {"eye": [4.05, 1.6, -4.65], "target": [6.0, 0.95, -2.1], "lens": 23, "hide": []},
+  "pantry": {"eye": [3.7, 1.6, 0.4], "target": [6.2, 0.95, 3.1], "lens": 25, "hide": []},
+  "board": {"eye": [1.0, 1.4, 1.95], "target": [0.9, 1.15, 5], "lens": 24, "hide": ["desk_12", "chair_12"]},
+  "top": {"eye": [-1.5, 25, 17], "target": [0, 0, 0.2], "lens": 35, "hide": ["ceiling", "ceiling_lights", "wall_s", "whiteboard"]}
+ }
+}

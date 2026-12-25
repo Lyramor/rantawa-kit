@@ -1,0 +1,1193 @@
+{
+ "angkot": {
+  "size": [
+   1.824,
+   2.021,
+   3.393
+  ],
+  "tris": 9898,
+  "nodes": [
+   "body",
+   "mark_door",
+   "mark_passenger",
+   "mark_passenger_2",
+   "mark_rider",
+   "wheel_front_L",
+   "wheel_front_R",
+   "wheel_rear_L",
+   "wheel_rear_R"
+  ],
+  "min": [
+   -0.912,
+   0.0,
+   -1.715
+  ],
+  "draws": 31,
+  "origin": "floor"
+ },
+ "ayam": {
+  "size": [
+   0.257,
+   0.497,
+   0.589
+  ],
+  "tris": 7758,
+  "nodes": [
+   "body",
+   "tail"
+  ],
+  "min": [
+   -0.129,
+   0.002,
+   -0.363
+  ],
+  "draws": 8,
+  "origin": "floor"
+ },
+ "bajaj": {
+  "size": [
+   1.364,
+   1.719,
+   2.36
+  ],
+  "tris": 9894,
+  "nodes": [
+   "body",
+   "mark_grip_L",
+   "mark_grip_R",
+   "mark_passenger",
+   "mark_passenger_2",
+   "mark_rider",
+   "steer",
+   "steer_axis",
+   "wheel_front",
+   "wheel_rear_L",
+   "wheel_rear_R"
+  ],
+  "min": [
+   -0.682,
+   0.0,
+   -1.213
+  ],
+  "draws": 29,
+  "origin": "floor"
+ },
+ "bangku_panjang": {
+  "size": [
+   1.3,
+   0.343,
+   0.279
+  ],
+  "tris": 1060,
+  "nodes": [
+   "bangku_panjang",
+   "mark_seat_1",
+   "mark_seat_2",
+   "mark_seat_3"
+  ],
+  "min": [
+   -0.65,
+   0.0,
+   -0.14
+  ],
+  "draws": 3,
+  "origin": "floor"
+ },
+ "buku_utang": {
+  "size": [
+   0.292,
+   0.255,
+   0.048
+  ],
+  "tris": 568,
+  "nodes": [
+   "buku_utang"
+  ],
+  "min": [
+   -0.146,
+   -0.108,
+   -0.006
+  ],
+  "draws": 5,
+  "rest": {
+   "rotX": -90,
+   "y": 0.006
+  },
+  "origin": "grip"
+ },
+ "ember": {
+  "size": [
+   0.359,
+   0.315,
+   0.388
+  ],
+  "tris": 3540,
+  "nodes": [
+   "ember"
+  ],
+  "min": [
+   -0.179,
+   0.0,
+   -0.169
+  ],
+  "draws": 5,
+  "origin": "floor"
+ },
+ "galon": {
+  "size": [
+   0.275,
+   0.488,
+   0.275
+  ],
+  "tris": 2516,
+  "nodes": [
+   "galon"
+  ],
+  "min": [
+   -0.138,
+   0.002,
+   -0.138
+  ],
+  "draws": 4,
+  "origin": "floor"
+ },
+ "gelas_teh": {
+  "size": [
+   0.12,
+   0.084,
+   0.164
+  ],
+  "tris": 2136,
+  "nodes": [
+   "gelas_teh"
+  ],
+  "min": [
+   -0.042,
+   -0.042,
+   -0.058
+  ],
+  "draws": 4,
+  "rest": {
+   "rotX": -90,
+   "y": 0.058
+  },
+  "origin": "grip"
+ },
+ "gerobak_bakso": {
+  "size": [
+   1.8,
+   2.04,
+   0.86
+  ],
+  "tris": 9896,
+  "nodes": [
+   "axle_back",
+   "axle_front",
+   "body",
+   "mark_buyer",
+   "mark_push",
+   "mark_seller",
+   "wheel_back",
+   "wheel_front"
+  ],
+  "min": [
+   -0.8,
+   0.0,
+   -0.43
+  ],
+  "draws": 25,
+  "origin": "floor"
+ },
+ "gerobak_gorengan": {
+  "size": [
+   1.799,
+   2.04,
+   0.86
+  ],
+  "tris": 9898,
+  "nodes": [
+   "axle_back",
+   "axle_front",
+   "body",
+   "mark_buyer",
+   "mark_push",
+   "mark_seller",
+   "wheel_back",
+   "wheel_front"
+  ],
+  "min": [
+   -0.8,
+   0.0,
+   -0.43
+  ],
+  "draws": 22,
+  "origin": "floor"
+ },
+ "gitar": {
+  "size": [
+   0.325,
+   1.002,
+   0.116
+  ],
+  "tris": 4132,
+  "nodes": [
+   "gitar"
+  ],
+  "min": [
+   -0.162,
+   -0.655,
+   -0.071
+  ],
+  "draws": 7,
+  "rest": {
+   "rotX": -90,
+   "y": 0.071
+  },
+  "origin": "grip"
+ },
+ "helm": {
+  "size": [
+   0.662,
+   0.616,
+   0.598
+  ],
+  "tris": 4066,
+  "nodes": [
+   "helm"
+  ],
+  "min": [
+   -0.331,
+   -0.293,
+   -0.312
+  ],
+  "draws": 5,
+  "rest": {
+   "rotX": 0,
+   "y": 0.293
+  },
+  "origin": "head_center"
+ },
+ "helm_ojol": {
+  "size": [
+   0.662,
+   0.619,
+   0.6
+  ],
+  "tris": 4282,
+  "nodes": [
+   "helm_ojol"
+  ],
+  "min": [
+   -0.331,
+   -0.293,
+   -0.314
+  ],
+  "draws": 6,
+  "rest": {
+   "rotX": 0,
+   "y": 0.293
+  },
+  "origin": "head_center"
+ },
+ "hp": {
+  "size": [
+   0.1,
+   0.192,
+   0.028
+  ],
+  "tris": 1352,
+  "nodes": [
+   "body",
+   "screen"
+  ],
+  "min": [
+   -0.051,
+   -0.096,
+   -0.008
+  ],
+  "draws": 4,
+  "rest": {
+   "rotX": -90,
+   "y": 0.008
+  },
+  "origin": "grip"
+ },
+ "jemuran": {
+  "size": [
+   2.893,
+   1.586,
+   0.681
+  ],
+  "tris": 7594,
+  "nodes": [
+   "jemuran"
+  ],
+  "min": [
+   -1.447,
+   0.0,
+   -0.34
+  ],
+  "draws": 14,
+  "origin": "floor"
+ },
+ "kabel_kusut": {
+  "size": [
+   8.043,
+   1.567,
+   0.238
+  ],
+  "tris": 7096,
+  "nodes": [
+   "kabel_kusut",
+   "mark_end_a",
+   "mark_end_b"
+  ],
+  "min": [
+   -4.022,
+   -1.469,
+   -0.117
+  ],
+  "draws": 6,
+  "origin": "hang"
+ },
+ "kandang_burung": {
+  "size": [
+   0.35,
+   0.607,
+   0.35
+  ],
+  "tris": 4784,
+  "nodes": [
+   "bird",
+   "kandang_burung"
+  ],
+  "min": [
+   -0.175,
+   -0.6,
+   -0.175
+  ],
+  "draws": 8,
+  "origin": "hang"
+ },
+ "koper": {
+  "size": [
+   0.512,
+   0.444,
+   0.208
+  ],
+  "tris": 3777,
+  "nodes": [
+   "koper"
+  ],
+  "min": [
+   -0.256,
+   -0.427,
+   -0.099
+  ],
+  "draws": 6,
+  "rest": {
+   "rotX": 0,
+   "y": 0.427
+  },
+  "origin": "grip"
+ },
+ "kucing_a": {
+  "size": [
+   0.38,
+   0.5,
+   0.379
+  ],
+  "tris": 9730,
+  "nodes": [
+   "body",
+   "head",
+   "tail"
+  ],
+  "min": [
+   -0.146,
+   -0.0,
+   -0.186
+  ],
+  "draws": 11,
+  "origin": "floor"
+ },
+ "kucing_b": {
+  "size": [
+   0.668,
+   0.311,
+   0.34
+  ],
+  "tris": 8172,
+  "nodes": [
+   "body",
+   "head",
+   "tail"
+  ],
+  "min": [
+   -0.369,
+   -0.0,
+   -0.127
+  ],
+  "draws": 10,
+  "origin": "floor"
+ },
+ "kursi_plastik": {
+  "size": [
+   0.364,
+   0.727,
+   0.483
+  ],
+  "tris": 2404,
+  "nodes": [
+   "kursi_plastik",
+   "mark_seat"
+  ],
+  "min": [
+   -0.182,
+   0.0,
+   -0.291
+  ],
+  "draws": 1,
+  "origin": "floor"
+ },
+ "lampu_jalan": {
+  "size": [
+   0.476,
+   4.178,
+   1.248
+  ],
+  "tris": 3150,
+  "nodes": [
+   "lampu_jalan",
+   "mark_light"
+  ],
+  "min": [
+   -0.238,
+   0.0,
+   -0.15
+  ],
+  "draws": 2,
+  "origin": "floor"
+ },
+ "laptop": {
+  "size": [
+   0.35,
+   0.246,
+   0.311
+  ],
+  "tris": 3308,
+  "nodes": [
+   "body",
+   "lid",
+   "screen"
+  ],
+  "min": [
+   -0.175,
+   0.0,
+   -0.191
+  ],
+  "draws": 9,
+  "rest": {
+   "rotX": 0,
+   "y": -0.0
+  },
+  "origin": "floor"
+ },
+ "layangan": {
+  "size": [
+   0.673,
+   1.672,
+   0.059
+  ],
+  "tris": 1128,
+  "nodes": [
+   "layangan",
+   "mark_string"
+  ],
+  "min": [
+   -0.337,
+   -1.315,
+   -0.047
+  ],
+  "draws": 6,
+  "origin": "hang"
+ },
+ "mangkok_bakso": {
+  "size": [
+   0.203,
+   0.203,
+   0.098
+  ],
+  "tris": 3512,
+  "nodes": [
+   "mangkok_bakso"
+  ],
+  "min": [
+   -0.101,
+   -0.151,
+   0.0
+  ],
+  "draws": 7,
+  "rest": {
+   "rotX": -90,
+   "y": -0.0
+  },
+  "origin": "grip"
+ },
+ "meja_warung": {
+  "size": [
+   1.247,
+   0.562,
+   0.707
+  ],
+  "tris": 7688,
+  "nodes": [
+   "mark_top",
+   "meja_warung"
+  ],
+  "min": [
+   -0.623,
+   0.0,
+   -0.354
+  ],
+  "draws": 4,
+  "origin": "floor"
+ },
+ "mobil": {
+  "size": [
+   1.9,
+   1.673,
+   3.476
+  ],
+  "tris": 9892,
+  "nodes": [
+   "body",
+   "mark_passenger",
+   "mark_rider",
+   "wheel_front_L",
+   "wheel_front_R",
+   "wheel_rear_L",
+   "wheel_rear_R"
+  ],
+  "min": [
+   -0.95,
+   0.0,
+   -1.741
+  ],
+  "draws": 26,
+  "origin": "floor"
+ },
+ "motor_a": {
+  "size": [
+   0.707,
+   1.039,
+   1.701
+  ],
+  "tris": 9894,
+  "nodes": [
+   "body",
+   "kickstand",
+   "mark_foot_L",
+   "mark_foot_R",
+   "mark_grip_L",
+   "mark_grip_R",
+   "mark_passenger",
+   "mark_passenger_foot_L",
+   "mark_passenger_foot_R",
+   "mark_rider",
+   "steer",
+   "steer_axis",
+   "wheel_front",
+   "wheel_rear"
+  ],
+  "min": [
+   -0.353,
+   -0.0,
+   -0.804
+  ],
+  "draws": 20,
+  "origin": "floor"
+ },
+ "motor_b": {
+  "size": [
+   0.707,
+   1.039,
+   1.776
+  ],
+  "tris": 9893,
+  "nodes": [
+   "body",
+   "kickstand",
+   "mark_foot_L",
+   "mark_foot_R",
+   "mark_grip_L",
+   "mark_grip_R",
+   "mark_passenger",
+   "mark_passenger_foot_L",
+   "mark_passenger_foot_R",
+   "mark_rider",
+   "steer",
+   "steer_axis",
+   "wheel_front",
+   "wheel_rear"
+  ],
+  "min": [
+   -0.354,
+   0.0,
+   -0.834
+  ],
+  "draws": 21,
+  "origin": "floor"
+ },
+ "motor_ojol": {
+  "size": [
+   0.707,
+   1.039,
+   1.701
+  ],
+  "tris": 9895,
+  "nodes": [
+   "body",
+   "kickstand",
+   "mark_foot_L",
+   "mark_foot_R",
+   "mark_grip_L",
+   "mark_grip_R",
+   "mark_passenger",
+   "mark_passenger_foot_L",
+   "mark_passenger_foot_R",
+   "mark_rider",
+   "steer",
+   "steer_axis",
+   "wheel_front",
+   "wheel_rear"
+  ],
+  "min": [
+   -0.353,
+   -0.0,
+   -0.804
+  ],
+  "draws": 22,
+  "origin": "floor"
+ },
+ "paket": {
+  "size": [
+   0.302,
+   0.192,
+   0.224
+  ],
+  "tris": 432,
+  "nodes": [
+   "paket"
+  ],
+  "min": [
+   -0.151,
+   -0.001,
+   -0.11
+  ],
+  "draws": 5,
+  "rest": {
+   "rotX": 0,
+   "y": 0.001
+  },
+  "origin": "floor"
+ },
+ "papan_pengumuman": {
+  "size": [
+   1.656,
+   1.798,
+   0.492
+  ],
+  "tris": 1152,
+  "nodes": [
+   "papan_pengumuman"
+  ],
+  "min": [
+   -0.828,
+   0.0,
+   -0.246
+  ],
+  "draws": 5,
+  "origin": "floor"
+ },
+ "payung": {
+  "size": [
+   1.017,
+   1.016,
+   0.953
+  ],
+  "tris": 2952,
+  "nodes": [
+   "payung"
+  ],
+  "min": [
+   -0.508,
+   -0.508,
+   -0.123
+  ],
+  "draws": 4,
+  "rest": {
+   "rotX": -90,
+   "y": 0.123
+  },
+  "origin": "grip"
+ },
+ "piring_nasi": {
+  "size": [
+   0.268,
+   0.268,
+   0.088
+  ],
+  "tris": 8664,
+  "nodes": [
+   "piring_nasi"
+  ],
+  "min": [
+   -0.134,
+   -0.184,
+   -0.0
+  ],
+  "draws": 9,
+  "rest": {
+   "rotX": -90,
+   "y": 0.0
+  },
+  "origin": "grip"
+ },
+ "pisang": {
+  "size": [
+   2.41,
+   2.321,
+   2.349
+  ],
+  "tris": 7472,
+  "nodes": [
+   "pisang"
+  ],
+  "min": [
+   -1.174,
+   0.0,
+   -1.186
+  ],
+  "draws": 7,
+  "origin": "floor"
+ },
+ "plastik_belanja": {
+  "size": [
+   0.251,
+   0.392,
+   0.157
+  ],
+  "tris": 3568,
+  "nodes": [
+   "plastik_belanja"
+  ],
+  "min": [
+   -0.125,
+   -0.383,
+   -0.075
+  ],
+  "draws": 7,
+  "rest": {
+   "rotX": 0,
+   "y": 0.383
+  },
+  "origin": "grip"
+ },
+ "pohon_ketapang": {
+  "size": [
+   4.011,
+   4.974,
+   3.748
+  ],
+  "tris": 9600,
+  "nodes": [
+   "pohon_ketapang"
+  ],
+  "min": [
+   -2.009,
+   0.0,
+   -1.874
+  ],
+  "draws": 6,
+  "origin": "floor"
+ },
+ "pohon_mangga": {
+  "size": [
+   3.913,
+   4.11,
+   3.592
+  ],
+  "tris": 9900,
+  "nodes": [
+   "pohon_mangga"
+  ],
+  "min": [
+   -1.936,
+   -0.0,
+   -1.844
+  ],
+  "draws": 8,
+  "origin": "floor"
+ },
+ "portal_gang": {
+  "size": [
+   4.64,
+   3.58,
+   0.59
+  ],
+  "tris": 3426,
+  "nodes": [
+   "barrier",
+   "portal_gang"
+  ],
+  "min": [
+   -2.32,
+   0.0,
+   -0.25
+  ],
+  "draws": 15,
+  "origin": "floor"
+ },
+ "pot_a": {
+  "size": [
+   0.835,
+   0.855,
+   0.82
+  ],
+  "tris": 2256,
+  "nodes": [
+   "pot_a"
+  ],
+  "min": [
+   -0.442,
+   0.0,
+   -0.422
+  ],
+  "draws": 5,
+  "origin": "floor"
+ },
+ "pot_b": {
+  "size": [
+   0.365,
+   0.834,
+   0.371
+  ],
+  "tris": 6738,
+  "nodes": [
+   "pot_b"
+  ],
+  "min": [
+   -0.176,
+   0.0,
+   -0.171
+  ],
+  "draws": 7,
+  "origin": "floor"
+ },
+ "pot_c": {
+  "size": [
+   0.66,
+   0.539,
+   0.267
+  ],
+  "tris": 7776,
+  "nodes": [
+   "pot_c"
+  ],
+  "min": [
+   -0.33,
+   0.0,
+   -0.117
+  ],
+  "draws": 12,
+  "origin": "floor"
+ },
+ "pot_gantung": {
+  "size": [
+   0.511,
+   0.966,
+   0.517
+  ],
+  "tris": 4114,
+  "nodes": [
+   "pot_gantung"
+  ],
+  "min": [
+   -0.257,
+   -0.961,
+   -0.266
+  ],
+  "draws": 8,
+  "origin": "hang"
+ },
+ "rambu_jalan": {
+  "size": [
+   0.62,
+   2.128,
+   0.252
+  ],
+  "tris": 1044,
+  "nodes": [
+   "rambu_jalan"
+  ],
+  "min": [
+   -0.31,
+   0.0,
+   -0.126
+  ],
+  "draws": 7,
+  "origin": "floor"
+ },
+ "sandal_pasang": {
+  "size": [
+   0.273,
+   0.081,
+   0.298
+  ],
+  "tris": 3568,
+  "nodes": [
+   "sandal_pasang"
+  ],
+  "min": [
+   -0.139,
+   0.0,
+   -0.163
+  ],
+  "draws": 2,
+  "origin": "floor"
+ },
+ "sapu": {
+  "size": [
+   0.421,
+   1.194,
+   0.111
+  ],
+  "tris": 3996,
+  "nodes": [
+   "mark_grip_lower",
+   "mark_grip_upper",
+   "sapu"
+  ],
+  "min": [
+   -0.206,
+   0.0,
+   -0.056
+  ],
+  "draws": 3,
+  "origin": "floor"
+ },
+ "semak": {
+  "size": [
+   1.281,
+   0.611,
+   0.835
+  ],
+  "tris": 4340,
+  "nodes": [
+   "semak"
+  ],
+  "min": [
+   -0.637,
+   0.0,
+   -0.396
+  ],
+  "draws": 6,
+  "origin": "floor"
+ },
+ "sendok": {
+  "size": [
+   0.049,
+   0.215,
+   0.02
+  ],
+  "tris": 900,
+  "nodes": [
+   "sendok"
+  ],
+  "min": [
+   -0.024,
+   -0.143,
+   -0.012
+  ],
+  "draws": 1,
+  "rest": {
+   "rotX": -90,
+   "y": 0.012
+  },
+  "origin": "grip"
+ },
+ "sepeda": {
+  "size": [
+   0.696,
+   0.85,
+   1.644
+  ],
+  "tris": 8954,
+  "nodes": [
+   "body",
+   "kickstand",
+   "mark_grip_L",
+   "mark_grip_R",
+   "mark_passenger",
+   "mark_rider",
+   "pedals",
+   "steer",
+   "steer_axis",
+   "wheel_front",
+   "wheel_rear"
+  ],
+  "min": [
+   -0.348,
+   0.0,
+   -0.79
+  ],
+  "draws": 19,
+  "origin": "floor"
+ },
+ "spanduk": {
+  "size": [
+   4.016,
+   0.928,
+   0.085
+  ],
+  "tris": 1264,
+  "nodes": [
+   "mark_tie_a",
+   "mark_tie_b",
+   "spanduk"
+  ],
+  "min": [
+   -2.008,
+   -0.87,
+   -0.055
+  ],
+  "draws": 3,
+  "origin": "hang"
+ },
+ "spatula": {
+  "size": [
+   0.08,
+   0.366,
+   0.041
+  ],
+  "tris": 1124,
+  "nodes": [
+   "spatula"
+  ],
+  "min": [
+   -0.04,
+   -0.267,
+   -0.025
+  ],
+  "draws": 2,
+  "rest": {
+   "rotX": -90,
+   "y": 0.025
+  },
+  "origin": "grip"
+ },
+ "tabung_gas": {
+  "size": [
+   0.339,
+   0.403,
+   0.339
+  ],
+  "tris": 3670,
+  "nodes": [
+   "tabung_gas"
+  ],
+  "min": [
+   -0.169,
+   0.0,
+   -0.169
+  ],
+  "draws": 4,
+  "origin": "floor"
+ },
+ "tas_kurir": {
+  "size": [
+   0.412,
+   0.461,
+   0.385
+  ],
+  "tris": 2032,
+  "nodes": [
+   "tas_kurir"
+  ],
+  "min": [
+   -0.206,
+   -0.445,
+   -0.151
+  ],
+  "draws": 5,
+  "rest": {
+   "rotX": 0,
+   "y": 0.445
+  },
+  "origin": "grip"
+ },
+ "tiang_listrik": {
+  "size": [
+   1.7,
+   6.24,
+   0.845
+  ],
+  "tris": 9068,
+  "nodes": [
+   "mark_cable_a",
+   "mark_cable_b",
+   "mark_cable_c",
+   "mark_cable_d",
+   "mark_cable_low",
+   "tiang_listrik"
+  ],
+  "min": [
+   -0.85,
+   0.0,
+   -0.58
+  ],
+  "draws": 11,
+  "origin": "floor"
+ },
+ "tong_sampah": {
+  "size": [
+   0.803,
+   0.74,
+   0.528
+  ],
+  "tris": 4392,
+  "nodes": [
+   "tong_sampah"
+  ],
+  "min": [
+   -0.308,
+   0.0,
+   -0.24
+  ],
+  "draws": 7,
+  "origin": "floor"
+ },
+ "wajan": {
+  "size": [
+   0.326,
+   0.564,
+   0.067
+  ],
+  "tris": 2372,
+  "nodes": [
+   "wajan"
+  ],
+  "min": [
+   -0.163,
+   -0.448,
+   -0.03
+  ],
+  "draws": 3,
+  "rest": {
+   "rotX": -90,
+   "y": 0.03
+  },
+  "origin": "grip"
+ }
+}

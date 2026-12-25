@@ -1,0 +1,431 @@
+{
+ "npc_bakso": {
+  "scale": 0.97,
+  "tris": 20557,
+  "gender": "m",
+  "age": 43,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "talk_a",
+   "cook"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#6E8052",
+    "cloth_trim": "#4F5E3A",
+    "cloth_cap": "#8E4433"
+   },
+   {
+    "cloth_shirt": "#D9C09A",
+    "cloth_trim": "#9A6A42",
+    "cloth_cap": "#6B4A63"
+   }
+  ]
+ },
+ "npc_bapak": {
+  "scale": 0.97,
+  "tris": 17957,
+  "gender": "m",
+  "age": 49,
+  "walk_clip": "walk_tired",
+  "idle_clips": [
+   "idle",
+   "squat_idle",
+   "talk_b",
+   "sit_idle"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#D08A5E",
+    "cloth_trim": "#8A4F33",
+    "cloth_pants": "#5A6470"
+   },
+   {
+    "cloth_shirt": "#A9BE93",
+    "cloth_trim": "#5F7350",
+    "cloth_pants": "#4E4A52"
+   },
+   {
+    "cloth_shirt": "#EADCC2",
+    "cloth_trim": "#B5483A",
+    "cloth_pants": "#7B6A8A"
+   }
+  ]
+ },
+ "npc_ojol": {
+  "scale": 1.0,
+  "tris": 24634,
+  "gender": "m",
+  "age": 31,
+  "walk_clip": "walk_brisk",
+  "idle_clips": [
+   "idle",
+   "phone_look",
+   "sit_idle"
+  ],
+  "tints": [
+   {
+    "cloth_pants": "#5B6B80"
+   },
+   {
+    "cloth_pants": "#6E6552"
+   }
+  ]
+ },
+ "npc_kantor_pria": {
+  "scale": 1.05,
+  "tris": 21600,
+  "gender": "m",
+  "age": 29,
+  "walk_clip": "walk_brisk",
+  "idle_clips": [
+   "idle",
+   "phone_call",
+   "phone_look"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#F1E7D8",
+    "cloth_tie": "#3F6B73",
+    "cloth_pants": "#5B4A40"
+   },
+   {
+    "cloth_shirt": "#D9B3AE",
+    "cloth_tie": "#4A4F5E",
+    "cloth_pants": "#3F4450"
+   },
+   {
+    "cloth_shirt": "#B7C9A8",
+    "cloth_tie": "#6B4630",
+    "cloth_pants": "#5E5A62"
+   }
+  ]
+ },
+ "npc_kantor_wanita": {
+  "scale": 0.98,
+  "tris": 20868,
+  "gender": "f",
+  "age": 27,
+  "walk_clip": "walk_brisk",
+  "idle_clips": [
+   "idle",
+   "phone_look",
+   "talk_a"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#BFD8C2",
+    "cloth_skirt": "#4A5A66"
+   },
+   {
+    "cloth_shirt": "#F1E7D8",
+    "cloth_skirt": "#8A4038"
+   },
+   {
+    "cloth_shirt": "#A9C6D3",
+    "cloth_skirt": "#4B4850"
+   }
+  ]
+ },
+ "npc_mahasiswa": {
+  "scale": 1.04,
+  "tris": 21249,
+  "gender": "m",
+  "age": 20,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle_tired",
+   "phone_look",
+   "lean_wall"
+  ],
+  "tints": [
+   {
+    "cloth_pants": "#4B4850",
+    "cloth_shoes": "#B5483A",
+    "cloth_flannel_print": "#A9D8C8"
+   },
+   {
+    "cloth_pants": "#A08B6A",
+    "cloth_shoes": "#4B5A70",
+    "cloth_flannel_print": "#C9C4E8"
+   }
+  ]
+ },
+ "npc_mahasiswi": {
+  "scale": 0.94,
+  "tris": 21892,
+  "gender": "f",
+  "age": 20,
+  "walk_clip": "walk_brisk",
+  "idle_clips": [
+   "idle",
+   "phone_look",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_hijab": "#D8B7A0",
+    "cloth_hijab_trim": "#B78F76",
+    "cloth_sweater": "#9DB79A",
+    "cloth_trim": "#7E9A7C",
+    "cloth_skirt": "#6B5648",
+    "cloth_bag": "#D9A441",
+    "cloth_bag_trim": "#9A6A42"
+   },
+   {
+    "cloth_hijab": "#8CA9B8",
+    "cloth_hijab_trim": "#6C8A9A",
+    "cloth_sweater": "#E3B4A6",
+    "cloth_trim": "#C9917F",
+    "cloth_skirt": "#55506A",
+    "cloth_bag": "#4E7F7A",
+    "cloth_bag_trim": "#355954"
+   },
+   {
+    "cloth_hijab": "#EADCC6",
+    "cloth_hijab_trim": "#C9B28E",
+    "cloth_sweater": "#A56A6E",
+    "cloth_trim": "#834E55",
+    "cloth_skirt": "#4B4850",
+    "cloth_bag": "#6E8052",
+    "cloth_bag_trim": "#4F5E3A"
+   }
+  ]
+ },
+ "npc_satpam": {
+  "scale": 1.03,
+  "tris": 22196,
+  "gender": "m",
+  "age": 39,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "idle_hips",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_uniform": "#8A6F52",
+    "cloth_uniform_dark": "#574433"
+   },
+   {
+    "cloth_uniform": "#E6DCC8",
+    "cloth_uniform_dark": "#3A4560"
+   }
+  ]
+ },
+ "npc_kasir": {
+  "scale": 0.95,
+  "tris": 22894,
+  "gender": "f",
+  "age": 22,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "talk_a",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#A9C6D3",
+    "cloth_pants": "#5C6F88"
+   },
+   {
+    "cloth_shirt": "#E9B9A0",
+    "cloth_pants": "#6A5848"
+   }
+  ]
+ },
+ "npc_remaja": {
+  "scale": 0.9,
+  "tris": 21460,
+  "gender": "m",
+  "age": 15,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "phone_look",
+   "idle_tired",
+   "laugh"
+  ],
+  "tints": [
+   {
+    "cloth_shirt": "#5F9488",
+    "cloth_trim": "#F3E3C7",
+    "cloth_pants": "#4F5668"
+   },
+   {
+    "cloth_shirt": "#C96F54",
+    "cloth_trim": "#F0D9A8",
+    "cloth_pants": "#5F6B4F"
+   },
+   {
+    "cloth_shirt": "#EFE3CC",
+    "cloth_trim": "#4E7F7A",
+    "cloth_pants": "#7A5A48"
+   }
+  ]
+ },
+ "npc_nenek": {
+  "scale": 0.87,
+  "tris": 20115,
+  "gender": "f",
+  "age": 71,
+  "walk_clip": "walk_tired",
+  "idle_clips": [
+   "idle_tired",
+   "sit_idle",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_kebaya_print": "#C9DCC4",
+    "cloth_kebaya_trim": "#5F7F6A"
+   },
+   {
+    "cloth_kebaya_print": "#C2D2E8",
+    "cloth_kebaya_trim": "#566C8A"
+   }
+  ]
+ },
+ "npc_ibu_belanja": {
+  "scale": 0.93,
+  "tris": 17942,
+  "gender": "f",
+  "age": 41,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "talk_big",
+   "idle_hips"
+  ],
+  "tints": [
+   {
+    "cloth_hijab": "#8FB0A8",
+    "cloth_daster_print": "#FFD9A8"
+   },
+   {
+    "cloth_hijab": "#C98A9B",
+    "cloth_daster_print": "#C8E6D2"
+   },
+   {
+    "cloth_hijab": "#6F86A3",
+    "cloth_daster_print": "#FFC9C0"
+   }
+  ]
+ },
+ "npc_kakek": {
+  "scale": 0.9,
+  "tris": 24184,
+  "gender": "m",
+  "age": 70,
+  "walk_clip": "walk_tired",
+  "idle_clips": [
+   "idle_tired",
+   "sit_idle",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_efe6d2": "#C9D3C0",
+    "cloth_e3d7bc": "#A9B79C"
+   },
+   {
+    "cloth_efe6d2": "#D8C3A5",
+    "cloth_e3d7bc": "#B99A72"
+   }
+  ]
+ },
+ "npc_petani": {
+  "scale": 0.99,
+  "tris": 24730,
+  "gender": "m",
+  "age": 48,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "squat_idle",
+   "talk_b"
+  ],
+  "tints": [
+   {
+    "cloth_6f8ca0": "#B5785A",
+    "cloth_5f7b8f": "#94604A",
+    "cloth_85735c": "#5F6470",
+    "cloth_73624d": "#4E525E"
+   },
+   {
+    "cloth_6f8ca0": "#8E9A6B",
+    "cloth_5f7b8f": "#737F55",
+    "cloth_85735c": "#6E5A4A",
+    "cloth_73624d": "#5A493C"
+   }
+  ]
+ },
+ "npc_anak_sd_a": {
+  "scale": 0.72,
+  "tris": 23546,
+  "gender": "m",
+  "age": 9,
+  "walk_clip": "walk_brisk",
+  "idle_clips": [
+   "idle",
+   "look_around",
+   "laugh"
+  ],
+  "tints": [
+   {
+    "cloth_3f6e9a": "#4E7F5A",
+    "cloth_e0a63a": "#E9DCC4"
+   },
+   {
+    "cloth_3f6e9a": "#8E4433",
+    "cloth_e0a63a": "#5F9488"
+   }
+  ]
+ },
+ "npc_anak_sd_b": {
+  "scale": 0.7,
+  "tris": 24343,
+  "gender": "f",
+  "age": 8,
+  "walk_clip": "walk",
+  "idle_clips": [
+   "idle",
+   "laugh",
+   "listen"
+  ],
+  "tints": [
+   {
+    "cloth_e0a63a": "#C98A9B",
+    "cloth_c4623f": "#8E5468"
+   },
+   {
+    "cloth_e0a63a": "#7FA8B5",
+    "cloth_c4623f": "#4E7485"
+   }
+  ]
+ },
+ "npc_ibu_gendong": {
+  "scale": 0.95,
+  "tris": 24620,
+  "gender": "f",
+  "age": 29,
+  "walk_clip": "baby_hold_walk",
+  "idle_clips": [
+   "baby_hold_idle"
+  ],
+  "tints": [
+   {
+    "cloth_d08a72": "#9FB08A",
+    "cloth_b8735d": "#7F9069",
+    "cloth_4f6472": "#6B4A52"
+   },
+   {
+    "cloth_d08a72": "#D9B36A",
+    "cloth_b8735d": "#B98F48",
+    "cloth_4f6472": "#4E5A4C"
+   }
+  ]
+ }
+}
