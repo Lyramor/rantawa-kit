@@ -73,7 +73,7 @@ BONES = list(skeleton.bone_table())
 BI = {n: i for i, n in enumerate(BONES)}
 BT = skeleton.bone_table()
 DETAIL = [1.0]   # pengali jumlah segitiga, diatur Character(detail=...)
-SCRATCH = os.environ.get("KLIP_SCRATCH", "/private/tmp/claude-501/s/189422828807/scratchpad/body")
+SCRATCH = os.environ.get("KLIP_SCRATCH", "/tmp/rantawa-kit/body")
 
 
 def bh(n):

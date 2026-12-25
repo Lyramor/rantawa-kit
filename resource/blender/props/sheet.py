@@ -7,7 +7,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-TILES = Path("/private/tmp/claude-501/s/189422828807/scratchpad/props/tiles")
+TILES = Path("/tmp/rantawa-kit/props/tiles")
 out, *names = sys.argv[1:]
 cols = 3 if len(names) > 2 else len(names)
 rows = -(-len(names) // cols)

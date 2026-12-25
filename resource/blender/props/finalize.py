@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / "glb" / "props"
-raw = json.loads(Path("/private/tmp/claude-501/s/189422828807/scratchpad/props/raw.json").read_text())
+raw = json.loads(Path("/tmp/rantawa-kit/props/raw.json").read_text())
 
 FACE_UP = "hp piring_nasi sendok mangkok_bakso gelas_teh payung buku_utang wajan spatula gitar".split()
 UPRIGHT = "plastik_belanja paket helm helm_ojol tas_kurir koper laptop".split()

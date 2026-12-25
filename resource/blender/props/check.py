@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import *  # noqa: F403
 
 DIR = clay.GLB / "props"
-TILES = Path("/private/tmp/claude-501/s/189422828807/scratchpad/props/tiles")
+TILES = Path("/tmp/rantawa-kit/props/tiles")
 TILES.mkdir(parents=True, exist_ok=True)
 VIEWS = dict(f=(0.75, -1, 0.42), b=(-0.75, 1, 0.42), s=(1, -0.02, 0.12), n=(0.02, -1, 0.1), t=(0.3, -0.75, 1.1))
 args = sys.argv[sys.argv.index("--") + 1:]
@@ -39,4 +39,4 @@ for pid in ids:
         dist = size.length * 0.5 / math.tan(math.atan(18 / 70)) * 1.06
         clay.preview(TILES / f"{pid}_{v}.jpg", mid + d * dist, mid, (700, 700), 70, 16, floor=lo.z > -0.02)
 if index:
-    (Path("/private/tmp/claude-501/s/189422828807/scratchpad/props") / "raw.json").write_text(json.dumps(data))
+    (Path("/tmp/rantawa-kit/props") / "raw.json").write_text(json.dumps(data))

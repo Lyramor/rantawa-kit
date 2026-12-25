@@ -12,7 +12,7 @@ import os
 import sys
 from pathlib import Path
 
-os.environ.setdefault("KLIP_SCRATCH", "/private/tmp/claude-501/s/189422828807/scratchpad/npc/body")
+os.environ.setdefault("KLIP_SCRATCH", "/tmp/rantawa-kit/npc/body")
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lib"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))

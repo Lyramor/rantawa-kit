@@ -103,7 +103,7 @@ def main():
         me.polygons.foreach_set("use_smooth", [True] * len(faces))
         ob = bpy.data.objects.new(clip, me)
         sc.collection.objects.link(ob)
-        folder = os.path.join(OUT, "preview") if not span else "/private/tmp/claude-501/s/189422828807/scratchpad/motion"
+        folder = os.path.join(OUT, "preview") if not span else "/tmp/rantawa-kit/motion"
         sc.render.filepath = os.path.join(folder, f"{clip}.png")
         bpy.ops.render.render(write_still=True)
         bpy.data.objects.remove(ob)
